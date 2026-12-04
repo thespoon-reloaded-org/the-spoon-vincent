@@ -58,7 +58,6 @@ const MOTS_BANDEAU = [
   "LIBANAIS",
   "MIJOTÉS",
   "JAPONAIS",
-  "RISOTTOS",
   "BISTROT",
   "MINESTRONE",
   "TRATTORIA",
@@ -82,7 +81,6 @@ const MOTS_BANDEAU = [
   "PORTUGAIS",
   "TAJINES",
   "GREC",
-  "POLENTAS",
   "PÉRUVIEN",
 ] as const;
 
@@ -201,7 +199,7 @@ export default async function RecherchePage({
             </h1>
             <p className="mb-8 max-w-lg text-lg leading-relaxed text-[#ffe3e9]">
               TheSpoon ne référence que les restaurants dont le meilleur plat se mange à la cuillère
-              — veloutés, mijotés, risottos, ramens. Tu réserves en deux tapes, tu notes en
+              — veloutés, mijotés, currys, ramens. Tu réserves en deux tapes, tu notes en
               cuillères.
             </p>
 
@@ -313,7 +311,7 @@ export default async function RecherchePage({
         <div className="-ml-[3%] w-[106%] -rotate-[0.6deg] overflow-hidden bg-[var(--color-ink)] py-3.5">
           {/* Durée calée sur le nombre d'entrées de MOTS_BANDEAU : la
               rallonger en même temps que la liste, sinon le ruban accélère. */}
-          <div className="flex w-max animate-[spoon-marquee_150s_linear_infinite] whitespace-nowrap font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-[var(--color-cream)] md:text-xl">
+          <div className="flex w-max animate-[spoon-marquee_140s_linear_infinite] whitespace-nowrap font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-[var(--color-cream)] md:text-xl">
             {/* Deux copies strictement identiques : l'animation translate de
                 -50 %, la seconde vient donc prendre exactement la place de la
                 première et la boucle ne se voit pas. La seconde est masquée
